@@ -1,0 +1,81 @@
+*{
+    font-family: 'Poppins',sans-serif;
+}
+.banner{
+    background-image: url(/WhatsApp\ Image\ 2025-02-12\ at\ 8.09.46\ PM.jpeg);
+    background-size:cover;
+    background-repeat: no-repeat;
+    padding: 200px;
+}
+.skills{
+    background-color: rgba(235, 235, 235, 0.911);
+    padding: 65px;
+}
+.contact{
+    padding:65px;
+}
+.card:hover{
+    background-color: rgb(246, 250, 230);
+}
+.nav-link:hover{
+    color: lch(33.09% 64.62 43.4 / 0.822);
+}
+.social-icons a {
+    
+    padding: 20px;
+    color: white;
+    transition: color 0.3s;
+  }
+
+  .social-icons a:hover {
+    color: #0dcaf0; /* Bootstrap info blue */
+  }
+
+   /* Hide arrows for input[type=number] in all major browsers */
+  input[type=number]::-webkit-inner-spin-button,
+  input[type=number]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+
+  @keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+.float-effect {
+  animation: float 3s ease-in-out infinite;
+}
+
+/* === Image Animation === */
+@keyframes pulse {
+  0%,100% { transform: scale(1); }
+  50%     { transform: scale(1.05); }
+}
+
+.pulse-effect {
+  animation: pulse 2s ease-in-out infinite;
+}
+
+/* === Rock Animation === */
+@keyframes rock {
+  0%,100% { transform: rotate(0deg); }
+  25%     { transform: rotate(3deg); }
+  75%     { transform: rotate(-3deg); }
+}
+
+.rock-effect {
+  animation: rock 4s ease-in-out infinite;
+  display: inline-block; /* helps smooth rotation */
+}
+
+/* Hover jump + border highlight for skill cards */
+.skills .card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border 0.3s ease;
+  border: 2px solid transparent;  /* default border invisible */
+}
+
+.skills .card:hover {
+  transform: translateY(-10px);   /* small upward jump */
+  border: 2px solid #0d6efd;      /* blue border on hover */
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15); /* subtle shadow */
+}
